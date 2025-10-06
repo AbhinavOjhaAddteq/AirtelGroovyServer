@@ -1,0 +1,31 @@
+server:
+  port: 8080
+
+logging:
+  level:
+    com.airtel.groovyrunner: DEBUG
+    org.springframework.security: DEBUG
+
+groovy:
+  script:
+    directory: ./scripts
+
+# Proxy Configuration
+proxy:
+  enabled: false
+  host: your-proxy-host.com
+  port: 8080
+  username: proxy-username  # Optional
+  password: proxy-password  # Optional
+
+# HTTP Timeout Configuration
+http:
+  timeout:
+    connection: 30000  # 30 seconds
+    socket: 60000      # 60 seconds
+    request: 30000     # 30 seconds
+
+jira:
+  base-url: https://enreap-sandbox3.atlassian.net
+  username: abhinav.ojha@enreap.com
+  api-token: abc
